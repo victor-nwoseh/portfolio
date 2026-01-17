@@ -46,12 +46,6 @@ export default function Hero({ name, role, ctaHref, socials }: HeroProps) {
       { text: "'AI Enthusiast'", className: "text-[#4facfe]" }, // Sky blue
       { text: ",", className: "text-[#f0f0f0]" }, // Off-white
       { text: "\n" },
-      { text: "  " },
-      { text: "state", className: "text-[#6bcf7f]" }, // Mint green
-      { text: ":", className: "text-[#c0c0c0]" }, // Silver
-      { text: " " },
-      { text: "'Probably over-engineering something right now'", className: "text-[#4facfe]" }, // Sky blue
-      { text: "\n" },
       { text: "};", className: "text-[#f0f0f0]" }, // Off-white
     ],
     []
@@ -157,7 +151,7 @@ export default function Hero({ name, role, ctaHref, socials }: HeroProps) {
           <a href={socials.find(s=>s.label.toLowerCase()==="linkedin")?.href || "#"} className="text-accent hover:text-accent-hover flex items-center justify-center" aria-label="LinkedIn">
             <LinkedInIcon className="w-6 h-6 flex-shrink-0" />
           </a>
-          <a href="https://drive.google.com/file/d/1YlOo3y9pjRzQRd5XEZG4T7-BI-63VSQu/view?pli=1" target="_blank" rel="noopener noreferrer" className="text-accent hover:text-accent-hover flex items-center justify-center" aria-label="Resume/CV">
+          <a href="https://drive.google.com/file/d/1X_HerJhhLXG2I9KbxbCh7uWsyT2pnNzE/view?usp=sharing" target="_blank" rel="noopener noreferrer" className="text-accent hover:text-accent-hover flex items-center justify-center" aria-label="Resume/CV">
             <CVIcon className="w-6 h-6 flex-shrink-0" />
           </a>
         </div>
@@ -166,5 +160,4 @@ export default function Hero({ name, role, ctaHref, socials }: HeroProps) {
     </motion.div>
   );
 }
-
 
